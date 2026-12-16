@@ -1,0 +1,13 @@
+[package]
+name = "html-entities"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+authors = ["Bindles"]
+description = "HTML named and numeric entity encoding and decoding shaped like the htmlentities gem."
+repository = "https://github.com/Bindles/html-entities"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/html-entities"
+readme = "README.md"
+keywords = ["rustports", "rust", "rails"]
+categories = ["development-tools"]
